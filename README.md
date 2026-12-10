@@ -43,4 +43,4 @@ About 3 to 5 minutes on a standard Colab CPU runtime. The grid searches take mos
 - Tested with Python 3.13, numpy 2.4.6, pandas 2.2.3, scikit-learn 1.6.1 and xgboost 3.4.1 (printed in the last code cell).
 
 ## Final commit
-Final notebook commit: `FILL_IN_AFTER_COMMITTING`
+Final notebook commit: `e4390e4efa01294673fa124e4c0e4facf4e7df68`
