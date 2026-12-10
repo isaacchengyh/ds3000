@@ -15,7 +15,7 @@ Predict a student's final exam score (`Exam_Score`, in points) from 12 study, sc
 ## Setup
 The notebook is written for **Google Colab**, which already has every package in `requirements.txt`.
 
-1. Download `StudentPerformanceFactors.csv` from the Kaggle link above.
+1. Download `DS3000_Project_Group8.ipynb` from the Kaggle link above.
 2. Upload it to the top level of your Google Drive ("My Drive").
 3. Open `DS3000_Project_Group10.ipynb` in Colab (File > Upload notebook, or open it from GitHub).
 
