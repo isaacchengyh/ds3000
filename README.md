@@ -1,6 +1,6 @@
 # DS3000 Project: Predicting Student Exam Scores
 
-**Group 10** · DS3000A Introduction to Machine Learning · Western University · Fall 2026
+**Group 8** · DS3000A Introduction to Machine Learning · Western University · Fall 2026
 Liam Quach · Nathan Trinh · Isaac Cheng · Raymond Jarvis
 
 ## Problem
